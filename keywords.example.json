@@ -1,0 +1,12 @@
+{
+  "keywords": [
+    "Avengers",
+    "Doomsday",
+    "Marvel",
+    "Robert Downey",
+    {
+      "keyword": "Doom",
+      "enabled": false
+    }
+  ]
+}
